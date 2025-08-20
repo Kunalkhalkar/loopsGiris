@@ -26,7 +26,7 @@ Explanation:
 		 num = temp;
 		 while(num > 0){
 			 int digit = num %10;
-			 ans += (int)Math.pow(digit , count);
+			 ans +=  digit * (count * digit)//(int)Math.pow(digit , count);
 			 count--;
 		 
 		 num/=10;
